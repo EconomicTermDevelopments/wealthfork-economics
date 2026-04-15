@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+title: "Introducing Wealthfork: A Computational Framework for Wealth Inequality / Income Distribution"
+authors:
+  - name: "Economic Research Collective"
+version: "1.0.0"
+date-released: "2026-02-17"
+license: MIT
+repository-code: "https://github.com/EconomicTermDevelopments/wealthfork-economics"
+keywords:
+  - economics
+  - wealthfork
+  - wealth-inequality-income-distribution
+  - computational-framework
+  - emerging-terminology
+abstract: "Wealthfork is defined here as the bifurcation point where initially homogeneous populations split into distinct wealth classes through self-reinforcing dynamics. This paper develops Wealthfork as a computational framework for wealth inequality / income distribution by linking the concept to bifurcation of initially similar households into divergent wealth classes, formalizing compounding return differentials, capital access gaps, and low mobility producing persistent class separation, and operationalizing Wealthfork with a transparent index built from channels such as return dispersion, capital access gap, inheritance flow, and savings rate gap, while also showing how Wealthfork can support comparative statics, empirical measurement, and policy simulation in reproducible economic research."

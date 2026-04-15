@@ -1,0 +1,25 @@
+{
+  "term": "Wealthfork",
+  "definition": "The bifurcation point where initially homogeneous populations split into distinct wealth classes through self-reinforcing dynamics.",
+  "etymology": "Compound: 'wealth' + 'fork' (bifurcation).",
+  "field": "Wealth Inequality / Income Distribution",
+  "subfields": [
+    "Wealth Inequality / Income Distribution",
+    "Macroeconomics",
+    "Behavioral Economics"
+  ],
+  "jel_codes": [
+    "D31",
+    "D63"
+  ],
+  "synonyms": [
+    "wealth bifurcation dynamics"
+  ],
+  "related_concepts": [
+    "Wealth inequality dynamics",
+    "Intergenerational persistence",
+    "Cumulative advantage"
+  ],
+  "first_usage": "2026",
+  "status": "emerging"
+}
